@@ -2,7 +2,7 @@
 import os
 
 ENTRY = (
-    "Libre-inspired kitchen perfume, one 10.00 g bottle (original, not the formula). "
+    "Libre-inspired kitchen perfume, 10.00 g bottle (original, not the formula). "
     "Use cosmetic-grade, alcohol-soluble materials within supplier IFRA limits.\n"
     "Top: mandarin 0.12 g, blackcurrant accord 0.04 g, petitgrain 0.04 g, lavender 0.20 g.\n"
     "Heart: orange blossom 0.20 g, jasmine 0.08 g; the lavender bridges top into heart.\n"
@@ -11,7 +11,7 @@ ENTRY = (
     "On a 0.01 g scale, weigh base, then heart, then top into a clean glass bottle; "
     "add the alcohol, cap and swirl until clear. Rest sealed, cool and dark for 14 days, "
     "swirling gently daily in week one, then decant into a spray bottle. Patch-test on the inner elbow for 24 hours "
-    "before wearing and stop if irritated. Keep away from flames and eyes."
+    "before wearing; stop if irritated. Keep from flames and eyes."
 )
 
 
